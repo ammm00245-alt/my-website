@@ -1,77 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+<title>My Website</title>
 
-    <style>
-        body{
-            font-family: Cambria,serif;
-            background-color: #f4f4f4;
+<style>
+body{
+    font-family: Cambria;
+    background-color: white;
+}
 
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            padding: 20px;
-            border: 2px solid black;
-            background-color: wheat;
-        }
-        h1 {
-           text-align: center;
-           color: navy;
-           font-size: 36px;
-        }
-        .dev {
-            color: red;
-            text-align: center;
-            border-bottom: 3px solid red;
-            display: inline-block;
-            padding-bottom: 5px;
-            margin: 0 auto 20px auto;
-        }
-        .content {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        .info p {
-            font-size: 20px;
-            color: black;
-        }
-        .label{
-            color: darkgreen;
-            font-weight: bold;
-        }
-        .image img {
-            width: 250px;
-            height: 200px;
-            border: 2px solid black;
-        }
-    </style>
+.container{
+    width: 80%;
+    margin: auto;
+    border: 2px solid black;
+    padding: 20px;
+    background-color: wheat;
+}
+
+h1{
+    text-align: center;
+    color: navy;
+}
+
+.dev{
+    color: red;
+    text-align: center;
+}
+
+.label{
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+img{
+    width: 200px;
+    border: 2px solid black;
+    transform: rotate(90deg);
+}
+</style>
+
 </head>
+
 <body>
 
-    <div class="container">
-        <h1>Welcom my website</h1>
-        <div style="text-align: center;">
-            <h2 class="dev">Dev Web</h2>
-        </div>
+<div class="container">
 
-        <div class="content">
-          <div class="info">
-            <p><span class="label">Full Name:</span>Manal Dahnoun</p>
-            <p><span class="label">Age:</span>21 years old</p>
-            <p><span class="label">Class:</span>computer science</p>
-            <p><span class="label">University:</span>Hama Lakhdar</p>
-          </div>
+<h1>Welcome to my website</h1>
+<h2 class="dev">Dev Web</h2>
 
-          <div class="image">
-            <img
-            src="myphoto.jpg"
-            alt="My Picture">
-          </div>
-    </div>
+<div class="content">
+
+<div>
+<p><span class="label">Full Name:</span> Manal Dahnoun</p>
+<p><span class="label">Age:</span> 21 years old</p>
+<p><span class="label">Class:</span> Computer Science</p>
+<p><span class="label">University:</span> Hama Lakhdar</p>
+</div>
+
+<div>
+<img src="myphoto.jpg" alt="My Photo">
+</div>
+
+</div>
+
+</div>
+
 </body>
 </html>
